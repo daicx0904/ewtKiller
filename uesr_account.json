@@ -1,0 +1,8 @@
+{
+  "users": [
+    {
+      "id": "user_id",
+      "pwd": "user_password"
+    }
+  ]
+}
