@@ -34,14 +34,11 @@ class Main:
         self.tab = self.webd.tab
 
     def islogin(self) -> bool:
-        if self.tab.ele("#login__password_userName", timeout=1):
+        is_login: bool = self.tab.ele("#login__password_userName", timeout=1)  # FIXME
 
-            print(f"login state: False")
-            return False
-        else:
+        print(f"login state: {is_login}")
 
-            print(f"login state: True")
-            return True
+        return is_login
 
     def login(self):
         if not self.islogin():
