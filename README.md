@@ -18,7 +18,8 @@
 
 ## 从源代码运行
 
-> [!IMPORTANT] 前提条件
+> [!IMPORTANT]
+> **前提条件**:
 >
 > 1. 您需要有一台可以长时间开机并接入互联网的电脑（Linux / Windows / macOS）
 > 2. 请安装 [Git](https://git-scm.com/)
@@ -64,8 +65,8 @@ uv sync
 uv run main.py
 ```
 
-> [!IMPORTANT] 注意:
->
+> [!IMPORTANT]
+> **注意:**
 > 在首次使用前，您须在[`settings.json`](./settings.json)中修改你的浏览器路径(一般默认即可)。除此以外您还须在[`user_account.json`](./uesr_account.json)中输入您e网通的账号和密码，格式如下:
 >
 > ```json
